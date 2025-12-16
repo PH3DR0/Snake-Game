@@ -1,0 +1,9 @@
+# depslib dependency file v1.0
+1765845772 source:c:\users\pedro\documents\snake game\snake game\main.cpp
+	<iostream>
+	<windows.h>
+	<fstream>
+	<conio.h>
+	<ctime>
+	<mmsystem.h>
+
